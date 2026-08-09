@@ -1,0 +1,9 @@
+[submodule "backenAPI"]
+	path = backenAPI
+	url = git@github.com:velizjhamil/SI2_backend_api.git
+[submodule "frontendWeb"]
+	path = frontendWeb
+	url = git@github.com:velizjhamil/SI2_frontend_web.git
+[submodule "appMobile"]
+	path = appMobile
+	url = git@github.com:velizjhamil/SI2_mobile_app.git
